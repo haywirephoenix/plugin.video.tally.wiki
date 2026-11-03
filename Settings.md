@@ -2,13 +2,6 @@
 
 Open them from Tally's context menu, or Add-ons → Video add-ons → Tally → Configure.
 
-## TMDb
-
-| Setting | What it does |
-| --- | --- |
-| TMDb API key | Needed for artwork, details, search, trending and popular lists, genres and seasons. A free key from themoviedb.org (Settings → API). |
-| Language | TMDb language code, e.g. `en-GB` or `en-US`. |
-
 ## Playback
 
 | Setting | What it does |
@@ -32,6 +25,7 @@ Open them from Tally's context menu, or Add-ons → Video add-ons → Tally → 
 | Test import | Try an export without changing anything: a report of what it would add. |
 | Import watch history | Merge a Floppy or Trakt export: see [[Importing history|Import]]. |
 | Import URL | The last URL imported from, offered again. |
+| Export watch history | Save Tally's history for another tracker: see [Exporting](Import#exporting). |
 
 ## Lists
 
@@ -59,6 +53,14 @@ See [[Sync]].
 | Paired devices | The devices this one syncs with and when they last synced; sync one now or remove it. |
 | Sync now | Get every paired device's changes now. |
 | Port | (Expert level) The port other devices reach this one on: 52401 by default. Devices find each other on 52402. |
+
+## TMDb
+
+| Setting | What it does |
+| --- | --- |
+| Get a free TMDb API key | Opens [themoviedb.org's API settings](https://www.themoviedb.org/settings/api) in a browser; without one, shows the address to open on another device. |
+| TMDb API key | Needed for artwork, details, search, trending and popular lists, genres and seasons. A free key from themoviedb.org (Settings → API). |
+| Language | TMDb language code, e.g. `en-GB` or `en-US`. |
 
 ## Advanced
 

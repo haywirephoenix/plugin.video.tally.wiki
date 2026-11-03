@@ -56,6 +56,31 @@ Tally reads Trakt's data in the shape Trakt's API gives it, which is what Trakt 
 - With [[Sync]] on, what an import adds reaches the paired devices like any other change.
 - Each run is logged.
 
+## Exporting
+
+Settings → Tracking → Export watch history saves Tally's history in another tracker's import format,
+in a folder you choose.
+
+| Tracker | File | Holds |
+| --- | --- | --- |
+| Trakt | `tally-trakt.csv` | Every play of a movie or episode, and the watchlist's movies and shows |
+
+Import it on trakt.tv under Settings → Your data. It is Trakt's CSV format, one flat list:
+
+```
+tmdb_id,type,watched_at,watchlisted_at
+603,movie,2024-10-25T20:00:00Z,
+62085,episode,2024-01-31T21:00:00Z,
+95396,show,,2024-03-02T18:12:40Z
+```
+
+- Every row is by TMDb id. Trakt has no season or episode columns, so an episode's row carries the
+  episode's own TMDb id, looked up from TMDb's season data. This needs the TMDb key; the first export
+  makes one request a season, and later ones use the cache.
+- An episode TMDb has no id for is left out, and listed when the export finishes.
+- Resume points, and Tally's in-progress and watched statuses, aren't exported: Trakt works them out
+  from the plays.
+
 ## Adding an importer
 
 Each importer is a JSON definition in `resources/importers/`, or in `importers/` in Tally's `addon_data`
