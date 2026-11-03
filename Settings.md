@@ -29,6 +29,7 @@ Open them from Tally's context menu, or Add-ons → Video add-ons → Tally → 
 | Count as watched after | How far through counts as watched (default 80%). Playing to the very end always counts. |
 | Save resume positions | Saves where you stopped, for Continue Watching. |
 | While playing, save the position every | Seconds between saves while playing. |
+| Test import | Try an export without changing anything: a report of what it would add. |
 | Import watch history | Merge a Floppy or Trakt export: see [[Importing history|Import]]. |
 | Import URL | The last URL imported from, offered again. |
 

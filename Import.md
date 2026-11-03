@@ -4,6 +4,18 @@
 watchlist, watched movies and episodes, and resume points. Choose **A file** or **A URL**. Tally
 recognises which app an export is from, and asks when it can't tell.
 
+## Try it first
+
+**Settings → Tracking → Test import** goes through the same steps without changing anything. The export is
+imported into a copy of Tally's data, and a report lists what importing it would add:
+
+- the titles it would add or move on (e.g. *Breaking Bad: in progress (now watchlist)*),
+- the plays, by movie and episode,
+- the resume points,
+- the entries it couldn't match on TMDb, which an import would leave out.
+
+Importing afterwards adds exactly what the report lists, unless something changes in between.
+
 Supported exports:
 
 | Tracker | Format | Definition |
