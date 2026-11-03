@@ -16,7 +16,7 @@ and your Kodi devices at home can keep each other up to date.
   cards can say *Coming Soon* or *New Episodes*.
 - **[[Sync]] between devices:** pair your PC, TV and other boxes with a code; each keeps everything, so any of
   them can be switched off or removed.
-- **[[Import|Importing history]]** from another tracker's export (Floppy CSV), and **[[TMDb Helper|TMDb-Helper]]**
+- **[[Importing history|Import]]** from another tracker's export (Floppy, Trakt), and **[[TMDb Helper|TMDb-Helper]]**
   support.
 - Pure Python and Kodi modules only, so it runs on low-powered boxes such as a webOS TV.
 
