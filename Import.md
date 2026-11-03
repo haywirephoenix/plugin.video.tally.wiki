@@ -96,7 +96,9 @@ folder, which can add one or override a built-in one. It names:
 **JSON:** an array of objects, or an object whose arrays of objects (at any depth) are each read. Each object
 is a row whose columns are its keys, nested objects' joined with dots (`movie.ids.tmdb`). `expand` names
 arrays whose items each make a row of their own, keeping their parents' columns: Trakt's watched shows
-expand `seasons` and `seasons.episodes`, giving columns like `seasons.episodes.number`.
+expand `seasons` and `seasons.episodes`, giving columns like `seasons.episodes.number`. `skip` names sections
+that aren't read: a zip's file, a JSON file or an object key whose name contains one of its words. Trakt's skips
+`favorites`, which look just like its watchlist.
 
 ### Fields
 
